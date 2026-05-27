@@ -1,0 +1,179 @@
+
+--- CAPTION-ONLY PARA [160]: Рисунок 1 – Схема работы системы
+
+==================================================
+FIGURE #1 body[162]
+Caption BEFORE (in prev 3 paras):
+  > 2.2 Организация работы пользователя с системой
+  [CAPTION-BEFORE] Рисунок 1 – Схема работы системы
+Inline text in image para: ''
+
+--- CAPTION-ONLY PARA [169]: Рисунок 2 – Диаграмма вариантов использования
+
+==================================================
+FIGURE #2 body[170]
+Caption BEFORE (in prev 3 paras):
+  > Диаграмма показывает связь действий пользователя, обработки информации и хранения данных в системе.
+  > 2.3 Функциональные возможности системы
+  [CAPTION-BEFORE] Рисунок 2 – Диаграмма вариантов использования
+Inline text in image para: ''
+
+--- CAPTION-ONLY PARA [183]: Рисунок 3 – Диаграмма компонентов системы
+
+==================================================
+FIGURE #3 body[184]
+Caption BEFORE (in prev 3 paras):
+  > 2.4 Архитектура серверной части системы
+  [CAPTION-BEFORE] Рисунок 3 – Диаграмма компонентов системы
+Inline text in image para: ''
+
+--- CAPTION-ONLY PARA [191]: Рисунок 4 – Диаграмма классов
+
+==================================================
+FIGURE #4 body[192]
+Caption BEFORE (in prev 3 paras):
+  > Дополнительно система включает сервис уведомлений и модуль авторизации пользователей, обеспечивающие
+  > 2.5 Структура данных системы
+  [CAPTION-BEFORE] Рисунок 4 – Диаграмма классов
+Inline text in image para: ''
+
+--- CAPTION-ONLY PARA [203]: Рисунок 5 – Диаграмма последовательности
+
+==================================================
+FIGURE #5 body[204]
+Caption BEFORE (in prev 3 paras):
+  > 2.6 Процесс обработки пользовательских запросов
+  [CAPTION-BEFORE] Рисунок 5 – Диаграмма последовательности
+Inline text in image para: ''
+
+--- CAPTION-ONLY PARA [217]: Рисунок 6 – Диаграмма состояний
+
+==================================================
+FIGURE #6 body[218]
+Caption BEFORE (in prev 3 paras):
+  > Диаграмма отражает взаимодействие компонентов системы при обработке задач и уведомлений.
+  > 2.7 Жизненный цикл задачи в системе
+  [CAPTION-BEFORE] Рисунок 6 – Диаграмма состояний
+Inline text in image para: ''
+
+--- CAPTION-ONLY PARA [222]: Рисунок 7 – Диаграмма развертывания
+
+==================================================
+FIGURE #7 body[223]
+Caption BEFORE (in prev 3 paras):
+  > Описание схемыДирамма показывает жизненный цикл задачи в системе управления задачами.Основные этапы:
+  > 2.8 Размещение компонентов системы
+  [CAPTION-BEFORE] Рисунок 7 – Диаграмма развертывания
+Inline text in image para: ''
+
+==================================================
+FIGURE #8 body[241]
+Caption BEFORE (in prev 3 paras):
+  > [TABLE]
+  > Editing and adding to lists
+Inline text in image para: ''
+
+==================================================
+FIGURE #9 body[247]
+Caption BEFORE (in prev 3 paras):
+  > Home page and list of tasks
+Inline text in image para: ''
+
+==================================================
+FIGURE #10 body[284]
+Caption BEFORE (in prev 3 paras):
+  > 3.2 Реализация серверной части
+  > 3.2.1 Структура проекта
+  > Ниже — логическое дерево каталога backend/ (без target/, .idea/).
+Inline text in image para: ''
+
+==================================================
+FIGURE #11 body[298]
+Caption BEFORE (in prev 3 paras):
+  > 3.2.3 Спецификация API
+  > Протокол: HTTP (в разработке — http://localhost:8080; для продакшена рекомендуется HTTPS).Модель: RE
+Inline text in image para: ''
+
+--- CAPTION-ONLY PARA [299]: Рисунок 9 – Схема архитектуры API — docs/diagrams/api-architecture.drawio.
+
+==================================================
+FIGURE #12 body[327]
+Caption BEFORE (in prev 3 paras):
+  > Таблица 9 – Автоматический интеграционный тест серверной части (Spring Boot)
+  > [TABLE]
+Inline text in image para: ''
+
+==================================================
+FIGURE #13 body[333]
+Caption BEFORE (in prev 3 paras):
+  > Таблица 10 – Ручные тест-кейсы REST API (Postman)
+  > [TABLE]
+  > Скриншот: результат запроса в Postman (статус, JSON) — вставьте для каждого кейса.
+Inline text in image para: ''
+
+==================================================
+FIGURE #14 body[334]
+Caption BEFORE (in prev 3 paras):
+  > [TABLE]
+  > Скриншот: результат запроса в Postman (статус, JSON) — вставьте для каждого кейса.
+Inline text in image para: ''
+
+==================================================
+FIGURE #15 body[338]
+Caption BEFORE (in prev 3 paras):
+  > 3.3 Реализация веб-приложения
+  > 3.3.1 Структура проекта
+Inline text in image para: ''
+
+==================================================
+FIGURE #16 body[376]
+Caption BEFORE (in prev 3 paras):
+  > Пример тест-кейса:
+  > Таблица 11 – Тест-кейсы функционального тестирования веб-приложения
+  > [TABLE]
+Inline text in image para: 'Скриншоты:'
+
+==================================================
+FIGURE #17 body[379]
+Caption BEFORE (in prev 3 paras):
+  > Скриншоты:
+  > 3.4 Реализация мобильного приложения
+  > 3.4.1 Структура проекта
+Inline text in image para: ''
+
+==================================================
+FIGURE #18 body[410]
+Caption BEFORE (in prev 3 paras):
+  > [TABLE]
+  > Скриншот: эмулятор или устройство с открытым главным экраном после входа.
+Inline text in image para: ''
+
+--- CAPTION-ONLY PARA [552]: Рисунок  — Организационная структура проекта
+
+==================================================
+FIGURE #19 body[553]
+Caption BEFORE (in prev 3 paras):
+  > Организационная структура проекта представлена на рисунке 5.1.
+  [CAPTION-BEFORE] Рисунок  — Организационная структура проекта
+Inline text in image para: ''
+
+--- CAPTION-ONLY PARA [575]: Рисунок  — Диаграмма Ганта проекта
+
+==================================================
+FIGURE #20 body[577]
+Caption BEFORE (in prev 3 paras):
+  > Календарное планирование проекта позволило организовать последовательное выполнение задач разработки
+  [CAPTION-BEFORE] Рисунок  — Диаграмма Ганта проекта
+  > (вставить диаграмму Ганта проекта из MS Project, draw.io или Excel)
+Inline text in image para: ''
+
+--- CAPTION-ONLY PARA [578]: – Диаграмма Ганта до оптимизации
+
+==================================================
+FIGURE #21 body[579]
+Caption BEFORE (in prev 3 paras):
+  > (вставить диаграмму Ганта проекта из MS Project, draw.io или Excel)
+  > – Диаграмма Ганта до оптимизации
+Inline text in image para: ''
+
+--- CAPTION-ONLY PARA [580]: – Диаграмма Ганта после оптимизации

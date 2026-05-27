@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.todo.list.mapper.UserMapper">
+
+    <resultMap id="UserResultMap" type="com.todo.list.domain.User">
+        <id property="id" column="id"/>
+        <result property="username" column="username"/>
+        <result property="password" column="password"/>
+        <result property="email" column="email"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id, username, password, email
+    </sql>
+
+    <insert id="insertUser" parameterType="com.todo.list.domain.User" useGeneratedKeys="true" keyProperty="id">
+        insert into user (username, password, email)
+        values (#{username}, #{password}, #{email})
+    </insert>
+
+    <select id="findByUsername" parameterType="string" resultMap="UserResultMap">
+        select
+        <include refid="Base_Column_List"/>
+        from user
+        where username = #{username}
+    </select>
+
+    <select id="findById" parameterType="long" resultMap="UserResultMap">
+        select
+        <include refid="Base_Column_List"/>
+        from user
+        where id = #{id}
+    </select>
+
+    <update id="updateEmail">
+        update user
+        set email = #{email}
+        where id = #{id}
+    </update>
+
+    <update id="updatePassword">
+        update user
+        set password = #{password}
+        where id = #{id}
+    </update>
+
+</mapper>
+
+

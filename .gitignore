@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+backend/target/
+backend/build/
+ToDoList/android/app/build/
+ToDoList/android/build/
+ToDoList/ios/build/
+ToDoList/.gradle/
+react/dist/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Env and secrets
+.env
+.env.*
+**/application-local.properties
+
+# Logs and temp
+*.log
+docs/_thesis*
+docs/_docx*
+docs/_ch5*
+
+# Large local media (not needed in repo)
+*.mp4
+*.zip
+
+# Nested git (use single root repo only)
+ToDoList/.git/

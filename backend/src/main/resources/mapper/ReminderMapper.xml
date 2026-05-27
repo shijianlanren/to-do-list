@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.todo.list.mapper.ReminderMapper">
+
+    <resultMap id="ReminderResultMap" type="com.todo.list.domain.Reminder">
+        <id property="id" column="id"/>
+        <result property="userId" column="user_id"/>
+        <result property="title" column="title"/>
+        <result property="description" column="description"/>
+        <result property="reminderTime" column="reminder_time"/>
+        <result property="isCompleted" column="is_completed"/>
+        <result property="priority" column="priority"/>
+        <result property="notificationId" column="notification_id"/>
+        <result property="createdAt" column="created_at"/>
+        <result property="updatedAt" column="updated_at"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id, user_id, title, description, reminder_time, is_completed, priority, notification_id, created_at, updated_at
+    </sql>
+
+    <insert id="insertReminder" parameterType="com.todo.list.domain.Reminder" useGeneratedKeys="true" keyProperty="id">
+        insert into reminder (user_id, title, description, reminder_time, is_completed, priority, notification_id)
+        values (#{userId}, #{title}, #{description}, #{reminderTime}, #{isCompleted}, #{priority}, #{notificationId})
+    </insert>
+
+    <select id="findByUserId" resultMap="ReminderResultMap">
+        select
+        <include refid="Base_Column_List"/>
+        from reminder
+        where user_id = #{userId}
+        order by reminder_time asc
+    </select>
+
+    <select id="findById" parameterType="long" resultMap="ReminderResultMap">
+        select
+        <include refid="Base_Column_List"/>
+        from reminder
+        where id = #{id}
+    </select>
+
+    <update id="updateReminder" parameterType="com.todo.list.domain.Reminder">
+        update reminder
+        set title = #{title},
+            description = #{description},
+            reminder_time = #{reminderTime},
+            is_completed = #{isCompleted},
+            priority = #{priority},
+            notification_id = #{notificationId},
+            updated_at = current_timestamp
+        where id = #{id}
+    </update>
+
+    <delete id="deleteById">
+        delete from reminder
+        where id = #{id} and user_id = #{userId}
+    </delete>
+
+    <select id="findUpcomingReminders" resultMap="ReminderResultMap">
+        select
+        <include refid="Base_Column_List"/>
+        from reminder
+        where user_id = #{userId}
+          and is_completed = 0
+          and reminder_time &gt;= #{now}
+          and reminder_time &lt;= #{endTime}
+        order by reminder_time asc
+    </select>
+
+</mapper>
+

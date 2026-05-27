@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.todo.list.mapper.TagMapper">
+
+    <resultMap id="TagResultMap" type="com.todo.list.domain.Tag">
+        <id property="id" column="id"/>
+        <result property="userId" column="user_id"/>
+        <result property="name" column="name"/>
+        <result property="color" column="color"/>
+        <result property="createdAt" column="created_at"/>
+        <result property="updatedAt" column="updated_at"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id, user_id, name, color, created_at, updated_at
+    </sql>
+
+    <insert id="insertTag" parameterType="com.todo.list.domain.Tag" useGeneratedKeys="true" keyProperty="id">
+        insert into tag (user_id, name, color)
+        values (#{userId}, #{name}, #{color})
+    </insert>
+
+    <select id="findById" parameterType="long" resultMap="TagResultMap">
+        select
+        <include refid="Base_Column_List"/>
+        from tag
+        where id = #{id}
+    </select>
+
+    <select id="findByUserId" parameterType="long" resultMap="TagResultMap">
+        select
+        <include refid="Base_Column_List"/>
+        from tag
+        where user_id = #{userId}
+        order by created_at desc
+    </select>
+
+    <update id="updateTag" parameterType="com.todo.list.domain.Tag">
+        update tag
+        set name = #{name},
+            color = #{color},
+            updated_at = current_timestamp
+        where id = #{id} and user_id = #{userId}
+    </update>
+
+    <delete id="deleteById">
+        delete from tag
+        where id = #{id} and user_id = #{userId}
+    </delete>
+
+    <insert id="insertTodoTag">
+        insert into todo_tag (todo_id, tag_id)
+        values (#{todoId}, #{tagId})
+        on duplicate key update id = id
+    </insert>
+
+    <delete id="deleteTodoTagsByTodoId">
+        delete from todo_tag
+        where todo_id = #{todoId}
+    </delete>
+
+    <select id="findTagIdsByTodoId" parameterType="long" resultType="long">
+        select tag_id
+        from todo_tag
+        where todo_id = #{todoId}
+    </select>
+
+    <select id="findTagsByTodoId" parameterType="long" resultMap="TagResultMap">
+        select t.id, t.user_id, t.name, t.color, t.created_at, t.updated_at
+        from tag t
+        inner join todo_tag tt on t.id = tt.tag_id
+        where tt.todo_id = #{todoId}
+    </select>
+
+</mapper>
+

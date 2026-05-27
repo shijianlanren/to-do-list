@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.todo.list.mapper.ListMapper">
+
+    <resultMap id="ListResultMap" type="com.todo.list.domain.TodoList">
+        <id property="id" column="id"/>
+        <result property="name" column="name"/>
+        <result property="icon" column="icon"/>
+        <result property="color" column="color"/>
+        <result property="userId" column="user_id"/>
+        <result property="isSystemDefault" column="is_system_default"/>
+        <result property="createdAt" column="created_at"/>
+        <result property="updatedAt" column="updated_at"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id, name, icon, color, user_id, is_system_default, created_at, updated_at
+    </sql>
+
+    <insert id="insertList" parameterType="com.todo.list.domain.TodoList" useGeneratedKeys="true" keyProperty="id">
+        insert into list (name, icon, color, user_id, is_system_default)
+        values (#{name}, #{icon}, #{color}, #{userId}, #{isSystemDefault})
+    </insert>
+
+    <select id="findByUserId" parameterType="long" resultMap="ListResultMap">
+        select
+        <include refid="Base_Column_List"/>
+        from list
+        where (is_system_default = 1 and user_id is null)
+           or (user_id = #{userId})
+        order by is_system_default desc, created_at asc
+    </select>
+
+    <select id="findById" parameterType="long" resultMap="ListResultMap">
+        select
+        <include refid="Base_Column_List"/>
+        from list
+        where id = #{id}
+    </select>
+
+    <update id="updateList" parameterType="com.todo.list.domain.TodoList">
+        update list
+        set name = #{name},
+            icon = #{icon},
+            color = #{color},
+            updated_at = current_timestamp
+        where id = #{id}
+    </update>
+
+    <delete id="deleteById">
+        delete from list
+        where id = #{id} and user_id = #{userId}
+    </delete>
+
+    <select id="countTodosByListId" resultType="int">
+        select count(*)
+        from todo_item
+        where list_id = #{listId} and user_id = #{userId}
+    </select>
+
+    <select id="countCompletedTodosByListId" resultType="int">
+        select count(*)
+        from todo_item
+        where list_id = #{listId} and user_id = #{userId} and is_completed = 1
+    </select>
+
+</mapper>
+

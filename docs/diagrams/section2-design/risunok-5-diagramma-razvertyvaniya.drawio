@@ -1,0 +1,86 @@
+<mxfile host="app.diagrams.net" modified="2026-05-27T00:00:00.000Z" agent="Mozilla/5.0" version="22.1.0" type="device">
+  <diagram id="fig5" name="Рисунок 5">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="&lt;b&gt;Рисунок 5 – Диаграмма развёртывания&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=14;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="16" width="1520" height="32" as="geometry"/>
+        </mxCell>
+
+        <!-- Устройство пользователя -->
+        <mxCell id="n-client" value="&lt;b&gt;Устройство пользователя&lt;/b&gt;" style="swimlane;html=1;startSize=28;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=0;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="480" y="70" width="360" height="140" as="geometry"/>
+        </mxCell>
+        <mxCell id="c-web" value="Веб-приложение" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="n-client">
+          <mxGeometry x="40" y="50" width="130" height="50" as="geometry"/>
+        </mxCell>
+        <mxCell id="c-android" value="Android-приложение" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="n-client">
+          <mxGeometry x="190" y="50" width="130" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Веб-сервер -->
+        <mxCell id="n-server" value="&lt;b&gt;Веб-сервер&lt;/b&gt;" style="swimlane;html=1;startSize=28;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=0;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="300" width="560" height="220" as="geometry"/>
+        </mxCell>
+        <mxCell id="s-api" value="Spring Boot API" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="n-server">
+          <mxGeometry x="30" y="45" width="150" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s-auth" value="Сервис аутентификации" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="n-server">
+          <mxGeometry x="200" y="45" width="160" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s-task" value="Сервис задач" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="n-server">
+          <mxGeometry x="380" y="45" width="150" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s-rem" value="Сервис напоминаний" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="n-server">
+          <mxGeometry x="115" y="120" width="160" height="45" as="geometry"/>
+        </mxCell>
+        <mxCell id="s-notif" value="Сервис уведомлений" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="n-server">
+          <mxGeometry x="305" y="120" width="160" height="45" as="geometry"/>
+        </mxCell>
+
+        <!-- Сервер базы данных -->
+        <mxCell id="n-db" value="&lt;b&gt;Сервер базы данных&lt;/b&gt;" style="swimlane;html=1;startSize=28;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=0;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="280" y="620" width="320" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="db-mysql" value="База данных MySQL&#xa;(to_do_list)" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="n-db">
+          <mxGeometry x="80" y="45" width="160" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- Push-сервер -->
+        <mxCell id="n-push" value="&lt;b&gt;Push-сервер&lt;/b&gt;" style="swimlane;html=1;startSize=28;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=0;fontFamily=Helvetica;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="720" y="620" width="280" height="130" as="geometry"/>
+        </mxCell>
+        <mxCell id="push-fcm" value="FCM" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" vertex="1" parent="n-push">
+          <mxGeometry x="90" y="50" width="100" height="45" as="geometry"/>
+        </mxCell>
+
+        <!-- HTTPS REST API -->
+        <mxCell id="e-client-server" style="endArrow=classic;startArrow=classic;html=1;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" edge="1" parent="1" source="n-client" target="n-server">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e-client-server-lbl" value="HTTPS (REST API)" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Helvetica;fontColor=#000000;" vertex="1" connectable="0" parent="e-client-server">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry"><mxPoint x="10" y="-8" as="offset"/></mxGeometry>
+        </mxCell>
+
+        <!-- Подключение к БД -->
+        <mxCell id="e-server-db" style="endArrow=classic;html=1;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" edge="1" parent="1" source="n-server" target="n-db">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e-server-db-lbl" value="Подключение к базе данных" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Helvetica;fontColor=#000000;" vertex="1" connectable="0" parent="e-server-db">
+          <mxGeometry x="-0.2" y="1" relative="1" as="geometry"><mxPoint x="20" y="-6" as="offset"/></mxGeometry>
+        </mxCell>
+
+        <!-- Push-уведомления -->
+        <mxCell id="e-server-push" style="endArrow=classic;html=1;strokeColor=#000000;fontFamily=Helvetica;fontSize=10;" edge="1" parent="1" source="n-server" target="n-push">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e-server-push-lbl" value="Push-уведомления" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=10;fontFamily=Helvetica;fontColor=#000000;" vertex="1" connectable="0" parent="e-server-push">
+          <mxGeometry x="-0.1" y="1" relative="1" as="geometry"><mxPoint y="-8" as="offset"/></mxGeometry>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

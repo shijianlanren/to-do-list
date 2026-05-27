@@ -1,0 +1,25 @@
+Соответствие файлов шаблону «图.docx», § 2 ПРОЕКТИРОВАНИЕ СИСТЕМЫ
+========================================================================
+
+Рисунок 2 – Диаграмма классов предметной области
+  → risunok-2-diagramma-klassov-predmetnoj-oblasti.drawio
+
+Рисунок 3 – Схема работы системы (в шаблоне: разделов курса)
+  → risunok-3-shema-raboty-sistemy.drawio
+
+Блок-схема алгоритма (в шаблоне: заказ; здесь: создание задачи)
+  → blok-shema-algoritma-sozdaniya-zadachi.drawio
+
+Рисунок 4 – Диаграмма компонентов
+  → risunok-4-diagramma-komponentov.drawio
+
+Рисунок 5 – Диаграмма развёртывания
+  → risunok-5-diagramma-razvertyvaniya.drawio
+
+Рисунок 6 – Диаграмма состояний (в шаблоне: заказ; здесь: задача TodoItem)
+  → risunok-6-diagramma-sostoyanij-zadachi.drawio
+
+Рисунок 7 – Диаграмма последовательности взаимодействия компонентов
+  → risunok-7-diagramma-posledovatelnosti-vhoda.drawio
+
+Открыть в https://app.diagrams.net или расширении Draw.io в VS Code/Cursor.

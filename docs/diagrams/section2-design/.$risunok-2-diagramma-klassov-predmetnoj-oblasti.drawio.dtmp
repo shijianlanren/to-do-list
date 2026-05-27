@@ -1,0 +1,180 @@
+<mxfile host="Electron" agent="Mozilla/5.0">
+  <diagram id="fig2" name="Рисунок 2">
+    <mxGraphModel dx="1285" dy="765" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=13;fontColor=#000000;fontFamily=Helvetica;" value="Рисунок 2 – Диаграмма классов предметной области" vertex="1">
+          <mxGeometry height="32" width="1520" x="40" y="16" as="geometry" />
+        </mxCell>
+        <mxCell id="clsEnum" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;fontSize=10;verticalAlign=top;spacing=0;" value="&lt;&lt;перечисление&gt;&gt;&#xa;&lt;div style=&quot;font-weight:700;text-align:center;padding:2px 0&quot;&gt;УровеньПриоритета&lt;/div&gt;&lt;hr style=&quot;border:none;border-top:1px solid #000;margin:0&quot;/&gt;&lt;div style=&quot;font-size:9px;text-align:left;padding:4px 8px;line-height:1.4;font-weight:400&quot;&gt;ОБЫЧНЫЙ = 0&lt;br/&gt;НИЗКИЙ = 1&lt;br/&gt;СРЕДНИЙ = 2&lt;br/&gt;ВЫСОКИЙ = 3&lt;br/&gt;&lt;br/&gt;(хранится как целое в задаче и напоминании)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="210" x="40" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="clsList" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;fontSize=10;verticalAlign=top;spacing=0;" value="&lt;div style=&quot;font-weight:700;text-align:center;padding:4px 0&quot;&gt;СписокДел&lt;/div&gt;&lt;hr style=&quot;border:none;border-top:1px solid #000;margin:0&quot;/&gt;&lt;div style=&quot;font-size:9px;text-align:left;padding:4px 8px;line-height:1.4;font-weight:400&quot;&gt;идентификатор&lt;br/&gt;название, значок, цвет&lt;br/&gt;идентификаторПользователя (необяз.)&lt;br/&gt;признакСистемногоСпискаПоУмолчанию&lt;br/&gt;датаСоздания, датаОбновления&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="300" x="520" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="clsUser" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;fontSize=10;verticalAlign=top;spacing=0;" value="&lt;div style=&quot;font-weight:700;text-align:center;padding:4px 0&quot;&gt;Пользователь&lt;/div&gt;&lt;hr style=&quot;border:none;border-top:1px solid #000;margin:0&quot;/&gt;&lt;div style=&quot;font-size:9px;text-align:left;padding:4px 8px;line-height:1.4;font-weight:400&quot;&gt;идентификатор&lt;br/&gt;имяПользователя, пароль&lt;br/&gt;электроннаяПочта&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="300" x="520" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="clsTodo" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;fontSize=10;verticalAlign=top;spacing=0;" value="&lt;div style=&quot;font-weight:700;text-align:center;padding:4px 0&quot;&gt;Задача&lt;/div&gt;&lt;hr style=&quot;border:none;border-top:1px solid #000;margin:0&quot;/&gt;&lt;div style=&quot;font-size:9px;text-align:left;padding:4px 8px;line-height:1.4;font-weight:400&quot;&gt;идентификатор&lt;br/&gt;идентификаторСписка&lt;br/&gt;идентификаторПользователя&lt;br/&gt;заголовок, описание&lt;br/&gt;признакВыполнения, признакИзбранного&lt;br/&gt;приоритет, срокИсполнения&lt;br/&gt;датаВыполнения&lt;br/&gt;датаСоздания, датаОбновления&lt;/div&gt;" vertex="1">
+          <mxGeometry height="175" width="300" x="520" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="clsRem" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;fontSize=10;verticalAlign=top;spacing=0;" value="&lt;div style=&quot;font-weight:700;text-align:center;padding:4px 0&quot;&gt;Напоминание&lt;/div&gt;&lt;hr style=&quot;border:none;border-top:1px solid #000;margin:0&quot;/&gt;&lt;div style=&quot;font-size:9px;text-align:left;padding:4px 8px;line-height:1.4;font-weight:400&quot;&gt;идентификатор&lt;br/&gt;идентификаторПользователя&lt;br/&gt;заголовок, описание&lt;br/&gt;времяНапоминания&lt;br/&gt;признакВыполнения, приоритет&lt;br/&gt;идентификаторОповещения (внешний)&lt;br/&gt;датаСоздания, датаОбновления&lt;/div&gt;" vertex="1">
+          <mxGeometry height="155" width="300" x="40" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="clsSet" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;fontSize=10;verticalAlign=top;spacing=0;" value="&lt;div style=&quot;font-weight:700;text-align:center;padding:4px 0&quot;&gt;НастройкиПользователя&lt;/div&gt;&lt;hr style=&quot;border:none;border-top:1px solid #000;margin:0&quot;/&gt;&lt;div style=&quot;font-size:9px;text-align:left;padding:4px 8px;line-height:1.4;font-weight:400&quot;&gt;идентификатор&lt;br/&gt;идентификаторПользователя (1 : 1)&lt;br/&gt;ежедневныеОповещенияВключены&lt;br/&gt;времяЕжедневныхОповещений&lt;br/&gt;датаОбновления&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="300" x="40" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="clsTT" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;fontSize=10;verticalAlign=top;spacing=0;" value="&lt;div style=&quot;font-weight:700;text-align:center;padding:4px 0&quot;&gt;СвязьЗадачаТег&lt;/div&gt;&lt;hr style=&quot;border:none;border-top:1px solid #000;margin:0&quot;/&gt;&lt;div style=&quot;font-size:9px;text-align:left;padding:4px 8px;line-height:1.4;font-weight:400&quot;&gt;идентификатор&lt;br/&gt;идентификаторЗадачи, идентификаторТега&lt;br/&gt;датаСоздания&lt;/div&gt;" vertex="1">
+          <mxGeometry height="95" width="260" x="920" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="clsTag" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontFamily=Helvetica;fontSize=10;verticalAlign=top;spacing=0;" value="&lt;div style=&quot;font-weight:700;text-align:center;padding:4px 0&quot;&gt;Тег&lt;/div&gt;&lt;hr style=&quot;border:none;border-top:1px solid #000;margin:0&quot;/&gt;&lt;div style=&quot;font-size:9px;text-align:left;padding:4px 8px;line-height:1.4;font-weight:400&quot;&gt;идентификатор&lt;br/&gt;идентификаторПользователя&lt;br/&gt;имя, цвет&lt;br/&gt;датаСоздания, датаОбновления&lt;br/&gt;(уникальность пары пользователь-имя)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="125" width="300" x="1240" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="eUL" edge="1" parent="1" source="clsUser" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#000000;endArrow=none;startArrow=none;fontFamily=Helvetica;fontSize=9;" target="clsList">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eULa" connectable="0" parent="eUL" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.5" y="1" as="geometry">
+            <mxPoint x="2" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eULb" connectable="0" parent="eUL" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.5" y="-1" as="geometry">
+            <mxPoint y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eUTd" edge="1" parent="1" source="clsUser" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=none;startArrow=none;fontFamily=Helvetica;fontSize=9;" target="clsTodo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eUTda" connectable="0" parent="eUTd" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.5" y="1" as="geometry">
+            <mxPoint x="4" y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eUTdb" connectable="0" parent="eUTd" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.5" y="-1" as="geometry">
+            <mxPoint y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eUR" edge="1" parent="1" source="clsUser" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=none;startArrow=none;fontFamily=Helvetica;fontSize=9;" target="clsRem">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eURa" connectable="0" parent="eUR" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.8" y="0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eURb" connectable="0" parent="eUR" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.85" y="0.2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eUS" edge="1" parent="1" source="clsUser" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=none;startArrow=none;fontFamily=Helvetica;fontSize=9;" target="clsSet">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="328" />
+              <mxPoint x="340" y="328" />
+              <mxPoint x="340" y="560" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eUSa" connectable="0" parent="eUS" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.85" y="0.3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eUSb" connectable="0" parent="eUS" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.9" y="0.3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eUTg" edge="1" parent="1" source="clsUser" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=none;startArrow=none;fontFamily=Helvetica;fontSize=9;" target="clsTag">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="670" y="260" />
+              <mxPoint x="1390" y="260" />
+              <mxPoint x="1390" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eUTga" connectable="0" parent="eUTg" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.2" y="-1" as="geometry">
+            <mxPoint x="-10" y="-4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eUTgb" connectable="0" parent="eUTg" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" y="-0.2" as="geometry">
+            <mxPoint x="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eLT" edge="1" parent="1" source="clsList" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=none;startArrow=none;fontFamily=Helvetica;fontSize=9;" target="clsTodo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eLTa" connectable="0" parent="eLT" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.5" y="1" as="geometry">
+            <mxPoint x="2" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eLTb" connectable="0" parent="eLT" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="0.5" y="-1" as="geometry">
+            <mxPoint y="-6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eTdT" edge="1" parent="1" source="clsTodo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=none;startArrow=none;fontFamily=Helvetica;fontSize=9;" target="clsTT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eTdTa" connectable="0" parent="eTdT" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.5" as="geometry">
+            <mxPoint x="4" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eTdTb" connectable="0" parent="eTdT" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="-8" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eTgT" edge="1" parent="1" source="clsTag" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=none;startArrow=none;fontFamily=Helvetica;fontSize=9;" target="clsTT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="eTgTa" connectable="0" parent="eTgT" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="1" vertex="1">
+          <mxGeometry relative="1" x="-0.5" as="geometry">
+            <mxPoint x="-4" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eTgTb" connectable="0" parent="eTgT" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;" value="0..*" vertex="1">
+          <mxGeometry relative="1" x="1" as="geometry">
+            <mxPoint x="6" y="4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eTP" edge="1" parent="1" source="clsTodo" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;dashed=1;endArrow=open;endFill=0;startArrow=none;fontFamily=Helvetica;fontSize=9;" target="clsEnum">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="480" />
+              <mxPoint x="170" y="480" />
+              <mxPoint x="170" y="235" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eTPl" connectable="0" parent="eTP" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;fontStyle=2" value="использует" vertex="1">
+          <mxGeometry relative="1" x="0.15" y="1" as="geometry">
+            <mxPoint x="-18" y="-10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRP" edge="1" parent="1" source="clsRem" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;dashed=1;endArrow=open;endFill=0;startArrow=none;fontFamily=Helvetica;fontSize=9;" target="clsEnum">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="170" y="357" />
+              <mxPoint x="170" y="235" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eRPl" connectable="0" parent="eRP" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontSize=9;fontFamily=Helvetica;fontColor=#000000;fontStyle=2" value="использует" vertex="1">
+          <mxGeometry relative="1" x="0.3" y="-1" as="geometry">
+            <mxPoint x="-12" y="6" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

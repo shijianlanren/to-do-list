@@ -1,0 +1,109 @@
+<mxfile host="app.diagrams.net" modified="2026-05-11T00:00:00.000Z" version="22.1.0" type="device">
+  <diagram id="fig6" name="Рисунок 6">
+    <mxGraphModel dx="1200" dy="900" grid="1" gridSize="10" guides="1" connect="1" arrows="1" page="1" pageScale="1" pageWidth="900" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="Рисунок 6 – Диаграмма состояний жизненного цикла задачи" style="text;html=1;strokeColor=none;fillColor=none;align=center;fontSize=12;fontColor=#000000;fontFamily=Helvetica;" vertex="1" parent="1">
+          <mxGeometry x="40" y="16" width="820" height="28" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="init" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="432" y="56" width="20" height="20" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="s0" value="Создана" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=11;fontFamily=Helvetica;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="372" y="92" width="156" height="44" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="dec" value="срок&#xa;исполнения?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;shadow=0;fontFamily=Helvetica;fontSize=9;fontColor=#000000;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="392" y="160" width="116" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="s1" value="Активная" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=11;fontFamily=Helvetica;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="220" y="288" width="140" height="44" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="s2" value="Просрочена" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=11;fontFamily=Helvetica;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="540" y="288" width="140" height="44" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="s3" value="Выполнена" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=11;fontFamily=Helvetica;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="372" y="400" width="156" height="44" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="s4" value="Удалена" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=11;fontFamily=Helvetica;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="372" y="492" width="156" height="44" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="fin" value="" style="shape=doubleEllipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="426" y="580" width="48" height="48" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="t01" value="создание записи" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontSize=10;fontFamily=Helvetica;" edge="1" parent="1" source="init" target="s0">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="t0d" value="анализ срока" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontSize=10;fontFamily=Helvetica;" edge="1" parent="1" source="s0" target="dec">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="tD1" value="[нет / не задан]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontSize=9;fontFamily=Helvetica;" edge="1" parent="1" source="dec" target="s1">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="450" y="250"/><mxPoint x="290" y="250"/></Array></mxGeometry>
+        </mxCell>
+
+        <mxCell id="tD2" value="[да]" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontSize=9;fontFamily=Helvetica;" edge="1" parent="1" source="dec" target="s2">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="450" y="250"/><mxPoint x="610" y="250"/></Array></mxGeometry>
+        </mxCell>
+
+        <mxCell id="t12" value="наступил срок" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontSize=10;fontFamily=Helvetica;" edge="1" parent="1" source="s1" target="s2">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="t21" value="изменён срок" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontSize=10;fontFamily=Helvetica;" edge="1" parent="1" source="s2" target="s1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="t13" value="отметить выполненной" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontSize=10;fontFamily=Helvetica;" edge="1" parent="1" source="s1" target="s3">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="290" y="380"/><mxPoint x="450" y="380"/></Array></mxGeometry>
+        </mxCell>
+
+        <mxCell id="t23" value="отметить выполненной" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontSize=10;fontFamily=Helvetica;" edge="1" parent="1" source="s2" target="s3">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="610" y="380"/><mxPoint x="450" y="380"/></Array></mxGeometry>
+        </mxCell>
+
+        <mxCell id="t31" value="снять отметку выполнения" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;dashed=1;fontSize=9;fontFamily=Helvetica;" edge="1" parent="1" source="s3" target="s1">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="500" y="422"/><mxPoint x="500" y="260"/><mxPoint x="290" y="260"/></Array></mxGeometry>
+        </mxCell>
+
+        <mxCell id="td0" value="удалить" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontSize=10;fontFamily=Helvetica;" edge="1" parent="1" source="s0" target="s4">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="340" y="114"/><mxPoint x="340" y="514"/><mxPoint x="372" y="514"/></Array></mxGeometry>
+        </mxCell>
+
+        <mxCell id="td1" value="удалить" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontSize=10;fontFamily=Helvetica;" edge="1" parent="1" source="s1" target="s4">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="200" y="310"/><mxPoint x="160" y="310"/><mxPoint x="160" y="514"/><mxPoint x="372" y="514"/></Array></mxGeometry>
+        </mxCell>
+
+        <mxCell id="td2" value="удалить" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontSize=10;fontFamily=Helvetica;" edge="1" parent="1" source="s2" target="s4">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="700" y="310"/><mxPoint x="740" y="310"/><mxPoint x="740" y="514"/><mxPoint x="528" y="514"/></Array></mxGeometry>
+        </mxCell>
+
+        <mxCell id="td3" value="удалить" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontSize=10;fontFamily=Helvetica;" edge="1" parent="1" source="s3" target="s4">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="t45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#000000;endArrow=block;endFill=1;fontFamily=Helvetica;" edge="1" parent="1" source="s4" target="fin">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="note" value="Поле «избранное» переключается отдельно и не задаёт отдельного состояния в модели жизненного цикла. Отдельного состояния «в работе» в базе данных нет." style="shape=note;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;fontSize=9;fontColor=#000000;fontFamily=Helvetica;align=left;size=10;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="560" y="252" width="280" height="64" as="geometry"/>
+        </mxCell>
+        <mxCell id="noteL" style="edgeStyle=orthogonalEdgeStyle;rounded=0;dashed=1;html=1;strokeColor=#000000;endArrow=none;startArrow=none;" edge="1" parent="1" source="note" target="s1">
+          <mxGeometry relative="1" as="geometry"><Array as="points"><mxPoint x="560" y="200"/><mxPoint x="360" y="200"/></Array></mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

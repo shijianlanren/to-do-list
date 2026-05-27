@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.todo.list.mapper.UserSettingsMapper">
+
+    <resultMap id="UserSettingsResultMap" type="com.todo.list.domain.UserSettings">
+        <id property="id" column="id"/>
+        <result property="userId" column="user_id"/>
+        <result property="dailyNotificationEnabled" column="daily_notification_enabled"/>
+        <result property="dailyNotificationTime" column="daily_notification_time"/>
+        <result property="updatedAt" column="updated_at"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id, user_id, daily_notification_enabled, daily_notification_time, updated_at
+    </sql>
+
+    <insert id="insertUserSettings" parameterType="com.todo.list.domain.UserSettings" useGeneratedKeys="true" keyProperty="id">
+        insert into user_settings (user_id, daily_notification_enabled, daily_notification_time)
+        values (#{userId}, #{dailyNotificationEnabled}, #{dailyNotificationTime})
+    </insert>
+
+    <select id="findByUserId" parameterType="long" resultMap="UserSettingsResultMap">
+        select
+        <include refid="Base_Column_List"/>
+        from user_settings
+        where user_id = #{userId}
+    </select>
+
+    <update id="updateUserSettings" parameterType="com.todo.list.domain.UserSettings">
+        update user_settings
+        set daily_notification_enabled = #{dailyNotificationEnabled},
+            daily_notification_time = #{dailyNotificationTime},
+            updated_at = current_timestamp
+        where user_id = #{userId}
+    </update>
+
+</mapper>
+
