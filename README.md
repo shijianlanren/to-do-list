@@ -17,3 +17,11 @@
 **Mobile:** `cd ToDoList` → `npm install` → указать IP сервера в `App.tsx` → `npm run android`.
 
 Подробности — в пояснительной записке, раздел 3.
+
+## Исходный код (ПРИЛОЖЕНИЕ 3)
+
+https://github.com/shijianlanren/to-do-list
+
+- `backend/` — сервер  
+- `react/` — веб-приложение  
+- `ToDoList/` — мобильное приложение (Android)
